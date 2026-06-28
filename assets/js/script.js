@@ -1,5 +1,16 @@
 // Simple interactive elements for the FUTECH KiDS app
 document.addEventListener('DOMContentLoaded', function() {
+    // Mobile navigation toggle
+    const navToggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('primary-nav');
+    if (navToggle && nav) {
+        navToggle.addEventListener('click', function() {
+            const open = nav.classList.toggle('open');
+            navToggle.classList.toggle('open', open);
+            navToggle.setAttribute('aria-expanded', String(open));
+        });
+    }
+
     // Add animation to feature cards on scroll
     const featureCards = document.querySelectorAll('.feature-card, .game-card, .subject-card');
     

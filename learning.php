@@ -1,4 +1,7 @@
-<?php include 'includes/header.php'; ?>
+<?php
+$page_title = 'Learning Center';
+include 'includes/header.php';
+?>
 
 <div class="page-header">
     <div class="container">
@@ -22,9 +25,9 @@
                         <li>Shapes and Patterns</li>
                     </ul>
                 </div>
-                <a href="games.php?subject=math" class="btn btn-primary">Practice Math</a>
+                <a href="games/math-quiz.php" class="btn btn-primary">Practice Math</a>
             </div>
-            
+
             <div class="subject-card">
                 <h3>Science</h3>
                 <p>Discover the wonders of science with exciting experiments and facts!</p>
@@ -37,9 +40,9 @@
                         <li>Simple Machines</li>
                     </ul>
                 </div>
-                <a href="games.php?subject=science" class="btn btn-primary">Explore Science</a>
+                <a href="games/science-explorer.php" class="btn btn-primary">Explore Science</a>
             </div>
-            
+
             <div class="subject-card">
                 <h3>Language Arts</h3>
                 <p>Improve your reading, writing and vocabulary skills!</p>
@@ -52,10 +55,10 @@
                         <li>Creative Writing</li>
                     </ul>
                 </div>
-                <a href="games.php?subject=language" class="btn btn-primary">Learn Language</a>
+                <a href="games/word-builder.php" class="btn btn-primary">Learn Language</a>
             </div>
         </div>
-        
+
         <div class="featured-content">
             <h2>Featured Lesson: The Water Cycle</h2>
             <div class="lesson-content">

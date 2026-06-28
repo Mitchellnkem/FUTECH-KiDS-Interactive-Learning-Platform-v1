@@ -1,16 +1,19 @@
-<?php include 'includes/header.php'; ?>
+<?php
+$page_title = 'Home';
+include 'includes/header.php';
+?>
 <div class="hero">
     <div class="container">
         <h2>Welcome to FUTECH KiDS!</h2>
         <p>Where learning meets fun! Explore exciting games and educational content designed just for you.</p>
-        <?php if(!isset($_SESSION['user_id'])): ?>
+        <?php if (!is_logged_in()): ?>
             <div class="cta-buttons">
                 <a href="register.php" class="btn btn-primary">Join Now</a>
                 <a href="learning.php" class="btn btn-secondary">Explore Learning</a>
             </div>
         <?php else: ?>
             <div class="welcome-user">
-                <h3>Hello, <?php echo $_SESSION['username']; ?>!</h3>
+                <h3>Hello, <?php echo e($_SESSION['username']); ?>!</h3>
                 <p>Ready to continue your learning adventure?</p>
                 <a href="games.php" class="btn btn-primary">Play Games</a>
             </div>

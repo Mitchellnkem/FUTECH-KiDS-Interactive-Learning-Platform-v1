@@ -1,0 +1,13 @@
+# Environment & secrets
+.env
+
+# Local SQLite database
+/data/
+*.sqlite
+*.sqlite3
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
